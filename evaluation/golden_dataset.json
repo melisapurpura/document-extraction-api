@@ -31,5 +31,16 @@
       "bank": "unknown",
       "account_number": "1122334455"
     }
+  },
+  {
+    "id": "case-004",
+    "input": {
+      "document_type": "bank_statement",
+      "text": "Estado de cuenta Banorte. Cuenta número: 4455667788. Resumen mensual."
+    },
+    "expected": {
+      "bank": "Banorte",
+      "account_number": "4455667788"
+    }
   }
 ]
