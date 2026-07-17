@@ -1,0 +1,35 @@
+[
+  {
+    "id": "case-001",
+    "input": {
+      "document_type": "bank_statement",
+      "text": "Estado de cuenta Santander. Cuenta número: 1234567890. Periodo mensual."
+    },
+    "expected": {
+      "bank": "Santander",
+      "account_number": "1234567890"
+    }
+  },
+  {
+    "id": "case-002",
+    "input": {
+      "document_type": "bank_statement",
+      "text": "BBVA Estado de cuenta. No. cuenta 9988776655. Saldo final del periodo."
+    },
+    "expected": {
+      "bank": "Bbva",
+      "account_number": "9988776655"
+    }
+  },
+  {
+    "id": "case-003",
+    "input": {
+      "document_type": "bank_statement",
+      "text": "Institución no catalogada. Cuenta: 1122334455. Resumen del periodo mensual."
+    },
+    "expected": {
+      "bank": "unknown",
+      "account_number": "1122334455"
+    }
+  }
+]
