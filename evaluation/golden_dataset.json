@@ -31,5 +31,16 @@
       "bank": "unknown",
       "account_number": "1122334455"
     }
+  },
+  {
+    "id": "case-005",
+    "input": {
+      "document_type": "bank_statement",
+      "text": "Estado de cuenta Banamex. Cuenta número: 6677889900. Resumen mensual."
+    },
+    "expected": {
+      "bank": "Banamex",
+      "account_number": "0000000000"
+    }
   }
 ]
